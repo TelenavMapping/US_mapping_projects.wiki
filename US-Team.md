@@ -10,7 +10,6 @@ Here are the members of the Telenav mapping team which are involved in US Projec
 | Lorand Rat | [lorandr_telenav](http://www.openstreetmap.org/user/lorandr_telenav) | 
 | Marian Poara | [marianp_telenav](http://www.openstreetmap.org/user/marianp_telenav) | 
 | Alina Negreanu | [alinan_telenav](http://www.openstreetmap.org/user/alinan_telenav) | 
-| Bogdan Petrea | [bogdanp_telenav](http://www.openstreetmap.org/user/bogdanp_telenav) | 
 | Horea Meleg | [hoream_telenav](http://www.openstreetmap.org/user/hoream_telenav) | 
 | Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
